@@ -10,4 +10,6 @@ public class QeatsApplication {
 		SpringApplication.run(QeatsApplication.class, args);
 	}
 
+
+
 }
